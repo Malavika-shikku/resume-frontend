@@ -1,0 +1,17 @@
+#bg1{
+    background-image:url('https://transitiontohired.com/wp-content/uploads/2020/06/Depositphotos_151248734_l-2015.jpg') ;
+    height: 600px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
+.innerBox{
+    background-color: rgba(245, 245, 220, 0.411);
+}
+#bg2{
+    background-image:url('https://www.theforage.com/blog/wp-content/uploads/2023/04/What-Is-a-Panel-Interview.jpg') ;
+    height: 600px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
